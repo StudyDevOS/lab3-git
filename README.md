@@ -14,4 +14,3 @@
 - git checkout / merge / rebase
 - git reset / revert / stash / rm
 - git remote / fetch / pull / push
-stash test
